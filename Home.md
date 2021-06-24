@@ -1,6 +1,7 @@
 # Welcome to the Chih-pih-team wiki!
-We are a friendly team that decided to create our own project. We are making a website dedicated to pizza delivery called Pizza Hub.
-
+This site is intended to be operated by a pizzeria in order to increase profit.
+The site uses several features, making it simple and straightforward, allowing it to retain customers by simplifying the order and it is impossible not to mention the simplification of attracting customers using the Internet.
+Thanks to good teamwork, we are going to do our best to satisfy the client with our work as much as possible, thereby making a website of a good level, allowing both the "old" school and the new one to make profits and spread using technology.
 ##  Our crew:
 * [Artem Privedinyuk](https://github.com/pi19v-group-dynamics/Chih-pih-team/wiki/Artem_Privedinyuk_(faster516))
 * [Mikhail Pavlov](https://github.com/pi19v-group-dynamics/Chih-pih-team/wiki/Mikhail_Pavlov_(Tekondrys))
